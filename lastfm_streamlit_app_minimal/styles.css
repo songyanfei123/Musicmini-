@@ -1,0 +1,40 @@
+
+html, body, [data-testid="stAppViewContainer"] {
+  background: #0e1117;
+  color: #EAECEF;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, "Apple Color Emoji", "Segoe UI Emoji";
+}
+section[data-testid="stSidebar"] { background: #11141b; border-right: 1px solid rgba(255,255,255,0.06); }
+.block-container { max-width: 1200px; }
+.card {
+  border-radius: 16px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.06), rgba(255,255,255,0.03));
+  border: 1px solid rgba(255,255,255,0.08);
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  margin: 12px 0;
+  box-shadow: 0 4px 22px rgba(0,0,0,0.35);
+}
+.card-img { min-height: 140px; background-size: cover; background-position: center; }
+.card-body { padding: 14px 16px; }
+.card-title { font-size: 20px; font-weight: 700; margin-bottom: 2px; }
+.card-sub { font-size: 13px; opacity: 0.85; margin-bottom: 10px; }
+a.btn {
+  text-decoration: none; border: 1px solid rgba(255,255,255,0.18);
+  padding: 6px 10px; border-radius: 10px; font-size: 13px;
+  transition: all .15s ease; display: inline-block;
+}
+a.btn:hover { transform: translateY(-1px) scale(1.01); border-color: rgba(255,255,255,0.35); }
+.pill-group { margin-top: 8px; }
+.pill {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(255,255,255,0.15);
+  margin: 3px 6px 0 0;
+  font-size: 12px;
+  opacity: .9;
+}
+.bio { font-size: 13px; line-height: 1.45; opacity: .9; margin-top: 6px; }
+.small-note { font-size: 12px; opacity: .8; margin-top: 6px; }
